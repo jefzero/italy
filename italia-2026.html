@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Itália 2026 ✈️ Roteiro de Viagem</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --terracotta: #C75B39;
+            --terracotta-dark: #A64B2E;
+            --olive: #5D6B4D;
+            --olive-light: #7A8B68;
+            --cream: #F5F0E8;
+            --cream-dark: #E8E0D4;
+            --gold: #D4A853;
+            --navy: #2C3E50;
+            --charcoal: #1A1A1A;
+            --venetian-red: #8B3A3A;
+            --florence-gold: #C9A227;
+            --rome-ochre: #CC7722;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Crimson Pro', Georgia, serif;
+            background: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--terracotta) 0%, var(--venetian-red) 50%, var(--navy) 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            text-align: center;
+            z-index: 2;
+            padding: 2rem;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 10vw, 7rem);
+            color: white;
+            font-weight: 400;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .hero h1 span {
+            font-style: italic;
+            color: var(--gold);
+        }
+
+        .hero-subtitle {
+            font-family: 'Lora', serif;
+            font-size: clamp(1rem, 3vw, 1.5rem);
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 2rem;
+            font-weight: 300;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+        }
+
+        .hero-dates {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2.5rem;
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 50px;
+            color: white;
+            font-size: 1.1rem;
+            letter-spacing: 0.1em;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 3rem;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-20px); }
+            60% { transform: translateX(-50%) translateY(-10px); }
+        }
+
+        .scroll-indicator svg {
+            width: 30px;
+            height: 30px;
+            fill: white;
+            opacity: 0.7;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            background: var(--charcoal);
+            padding: 1rem;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.2);
+            color: white;
+            padding: 0.6rem 1.2rem;
+            font-family: 'Lora', serif;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-radius: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .nav-btn:hover, .nav-btn.active {
+            background: var(--terracotta);
+            border-color: var(--terracotta);
+        }
+
+        .nav-btn.florenca { --accent: var(--florence-gold); }
+        .nav-btn.veneza { --accent: var(--venetian-red); }
+        .nav-btn.roma { --accent: var(--rome-ochre); }
+
+        .nav-btn.florenca:hover, .nav-btn.florenca.active { background: var(--florence-gold); border-color: var(--florence-gold); }
+        .nav-btn.veneza:hover, .nav-btn.veneza.active { background: var(--venetian-red); border-color: var(--venetian-red); }
+        .nav-btn.roma:hover, .nav-btn.roma.active { background: var(--rome-ochre); border-color: var(--rome-ochre); }
+
+        /* Summary Cards */
+        .summary-section {
+            padding: 5rem 2rem;
+            background: var(--cream);
+        }
+
+        .summary-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .summary-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            border-left: 4px solid var(--terracotta);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .summary-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+        }
+
+        .summary-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--terracotta);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .summary-card .value {
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--charcoal);
+            margin-bottom: 0.5rem;
+        }
+
+        .summary-card .detail {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Timeline Section */
+        .timeline-section {
+            padding: 5rem 2rem;
+            background: linear-gradient(180deg, var(--cream) 0%, var(--cream-dark) 100%);
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--charcoal);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: var(--terracotta);
+            margin: 1rem auto 0;
+        }
+
+        .timeline {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--florence-gold), var(--venetian-red), var(--rome-ochre));
+            border-radius: 3px;
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 20px;
+            }
+        }
+
+        .day-card {
+            position: relative;
+            width: 45%;
+            padding: 2rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .day-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .day-card:nth-child(odd) {
+            margin-left: 5%;
+        }
+
+        .day-card:nth-child(even) {
+            margin-left: 50%;
+        }
+
+        @media (max-width: 768px) {
+            .day-card {
+                width: calc(100% - 50px);
+                margin-left: 50px !important;
+            }
+        }
+
+        .day-card::before {
+            content: '';
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            background: white;
+            border: 3px solid var(--terracotta);
+            border-radius: 50%;
+            top: 2rem;
+        }
+
+        .day-card:nth-child(odd)::before {
+            right: -38px;
+        }
+
+        .day-card:nth-child(even)::before {
+            left: -38px;
+        }
+
+        @media (max-width: 768px) {
+            .day-card::before {
+                left: -38px !important;
+                right: auto !important;
+            }
+        }
+
+        .day-card.florenca { border-top: 4px solid var(--florence-gold); }
+        .day-card.florenca::before { border-color: var(--florence-gold); }
+
+        .day-card.veneza { border-top: 4px solid var(--venetian-red); }
+        .day-card.veneza::before { border-color: var(--venetian-red); }
+
+        .day-card.roma { border-top: 4px solid var(--rome-ochre); }
+        .day-card.roma::before { border-color: var(--rome-ochre); }
+
+        .day-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .day-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--terracotta);
+            line-height: 1;
+        }
+
+        .day-card.florenca .day-number { color: var(--florence-gold); }
+        .day-card.veneza .day-number { color: var(--venetian-red); }
+        .day-card.roma .day-number { color: var(--rome-ochre); }
+
+        .day-date {
+            background: var(--cream);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .day-city {
+            font-family: 'Lora', serif;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: #888;
+            margin-bottom: 1rem;
+        }
+
+        .day-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--charcoal);
+        }
+
+        .day-activities {
+            list-style: none;
+        }
+
+        .day-activities li {
+            padding: 0.6rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.8rem;
+        }
+
+        .day-activities li:last-child {
+            border-bottom: none;
+        }
+
+        .activity-icon {
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .activity-text {
+            flex: 1;
+        }
+
+        .activity-text strong {
+            color: var(--charcoal);
+        }
+
+        .options-container {
+            margin-top: 1rem;
+            padding: 1rem;
+            background: var(--cream);
+            border-radius: 8px;
+        }
+
+        .options-title {
+            font-family: 'Lora', serif;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--terracotta);
+            margin-bottom: 0.8rem;
+        }
+
+        .option {
+            padding: 0.8rem;
+            background: white;
+            border-radius: 6px;
+            margin-bottom: 0.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .option:hover {
+            border-color: var(--terracotta);
+        }
+
+        .option.selected {
+            border-color: var(--olive);
+            background: rgba(93, 107, 77, 0.1);
+        }
+
+        .option-label {
+            font-weight: 600;
+            color: var(--olive);
+            margin-bottom: 0.3rem;
+        }
+
+        /* Budget Section */
+        .budget-section {
+            padding: 5rem 2rem;
+            background: var(--charcoal);
+            color: white;
+        }
+
+        .budget-section .section-title {
+            color: white;
+        }
+
+        .budget-section .section-title::after {
+            background: var(--gold);
+        }
+
+        .budget-grid {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .budget-item {
+            background: rgba(255,255,255,0.05);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .budget-item:hover {
+            background: rgba(255,255,255,0.1);
+            transform: translateY(-3px);
+        }
+
+        .budget-item h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .budget-value {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .budget-note {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.6);
+        }
+
+        .budget-total {
+            grid-column: 1 / -1;
+            background: linear-gradient(135deg, var(--terracotta) 0%, var(--venetian-red) 100%);
+            text-align: center;
+            padding: 3rem;
+        }
+
+        .budget-total h4 {
+            color: white;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .budget-total .budget-value {
+            font-size: 3rem;
+            color: white;
+        }
+
+        /* Gastronomy Section */
+        .gastro-section {
+            padding: 5rem 2rem;
+            background: var(--cream);
+        }
+
+        .gastro-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        @media (max-width: 900px) {
+            .gastro-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .gastro-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: transform 0.4s ease;
+        }
+
+        .gastro-card:hover {
+            transform: scale(1.02);
+        }
+
+        .gastro-header {
+            padding: 2rem;
+            color: white;
+            text-align: center;
+        }
+
+        .gastro-card.florenca .gastro-header { background: linear-gradient(135deg, var(--florence-gold), #A68521); }
+        .gastro-card.veneza .gastro-header { background: linear-gradient(135deg, var(--venetian-red), #6B2A2A); }
+        .gastro-card.roma .gastro-header { background: linear-gradient(135deg, var(--rome-ochre), #A65F1A); }
+
+        .gastro-header h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .gastro-header span {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .gastro-body {
+            padding: 2rem;
+        }
+
+        .dish {
+            padding: 1rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .dish:last-child {
+            border-bottom: none;
+        }
+
+        .dish-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--charcoal);
+            margin-bottom: 0.3rem;
+        }
+
+        .dish-desc {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        /* Tips Section */
+        .tips-section {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--olive) 0%, var(--olive-light) 100%);
+            color: white;
+        }
+
+        .tips-section .section-title {
+            color: white;
+        }
+
+        .tips-section .section-title::after {
+            background: var(--cream);
+        }
+
+        .tips-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .tip-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .tip-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .tip-card ul {
+            list-style: none;
+        }
+
+        .tip-card li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .tip-card li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+        }
+
+        /* Countdown */
+        .countdown-section {
+            padding: 4rem 2rem;
+            background: var(--charcoal);
+            text-align: center;
+        }
+
+        .countdown-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 2rem;
+        }
+
+        .countdown-grid {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .countdown-item {
+            text-align: center;
+        }
+
+        .countdown-value {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: white;
+            line-height: 1;
+        }
+
+        .countdown-label {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.6);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-top: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            padding: 3rem 2rem;
+            background: var(--navy);
+            text-align: center;
+            color: rgba(255,255,255,0.7);
+        }
+
+        footer p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+
+        footer .emoji {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        /* Checklist Modal */
+        .checklist-btn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--terracotta);
+            color: white;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(199, 91, 57, 0.4);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .checklist-btn:hover {
+            transform: scale(1.1);
+            background: var(--terracotta-dark);
+        }
+
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.7);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 1001;
+            padding: 1rem;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: white;
+            border-radius: 16px;
+            max-width: 500px;
+            width: 100%;
+            max-height: 80vh;
+            overflow-y: auto;
+            animation: modalIn 0.3s ease;
+        }
+
+        @keyframes modalIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .modal-header {
+            padding: 1.5rem 2rem;
+            background: var(--terracotta);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-header h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .modal-body {
+            padding: 2rem;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .checklist-item input[type="checkbox"] {
+            width: 22px;
+            height: 22px;
+            accent-color: var(--olive);
+            cursor: pointer;
+        }
+
+        .checklist-item label {
+            flex: 1;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .checklist-item input:checked + label {
+            text-decoration: line-through;
+            color: #999;
+        }
+
+        .checklist-category {
+            font-family: 'Lora', serif;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--terracotta);
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .checklist-category:first-child {
+            margin-top: 0;
+        }
+
+        .progress-bar {
+            height: 8px;
+            background: #eee;
+            border-radius: 4px;
+            margin-top: 1.5rem;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--olive), var(--olive-light));
+            border-radius: 4px;
+            transition: width 0.4s ease;
+        }
+
+        .progress-text {
+            text-align: center;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-icon">🇮🇹</div>
+            <h1><span>Itália</span> 2026</h1>
+            <p class="hero-subtitle">Gastronomia • Bares • Dolce Far Niente</p>
+            <div class="hero-dates">📅 15 a 26 de Fevereiro • 11 Noites</div>
+        </div>
+        <div class="scroll-indicator">
+            <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <button class="nav-btn active" data-section="resumo">Resumo</button>
+            <button class="nav-btn florenca" data-section="florenca">🏛️ Florença</button>
+            <button class="nav-btn veneza" data-section="veneza">🎭 Veneza</button>
+            <button class="nav-btn roma" data-section="roma">🏟️ Roma</button>
+            <button class="nav-btn" data-section="orcamento">💰 Orçamento</button>
+            <button class="nav-btn" data-section="gastronomia">🍝 Gastronomia</button>
+            <button class="nav-btn" data-section="dicas">💡 Dicas</button>
+        </div>
+    </nav>
+
+    <!-- Summary Section -->
+    <section class="summary-section" id="resumo">
+        <div class="summary-grid">
+            <div class="summary-card">
+                <h3>👥 Grupo</h3>
+                <div class="value">10 Pessoas</div>
+                <div class="detail">9 adultos + 1 criança (10 anos)</div>
+            </div>
+            <div class="summary-card">
+                <h3>🏠 Bases</h3>
+                <div class="value">3 Cidades</div>
+                <div class="detail">Florença (4N) → Veneza (2N) → Roma (5N)</div>
+            </div>
+            <div class="summary-card">
+                <h3>💶 Câmbio</h3>
+                <div class="value">€1 = R$6,47</div>
+                <div class="detail">Câmbio Wise (atualizado)</div>
+            </div>
+            <div class="summary-card">
+                <h3>🎯 Foco</h3>
+                <div class="value">Custo-Benefício</div>
+                <div class="detail">Bares, trattorias, cicchetti & passeios grátis</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline-section" id="roteiro">
+        <h2 class="section-title">Roteiro Dia a Dia</h2>
+        <div class="timeline" id="florenca">
+            <!-- Dia 1 -->
+            <div class="day-card florenca">
+                <div class="day-header">
+                    <span class="day-number">01</span>
+                    <span class="day-date">15/02 • Dom</span>
+                </div>
+                <div class="day-city">Florença</div>
+                <h3 class="day-title">Chegada na Itália ✈️</h3>
+                <ul class="day-activities">
+                    <li>
+                        <span class="activity-icon">✈️</span>
+                        <span class="activity-text"><strong>Chegada em Roma (FCO)</strong></span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🚆</span>
+                        <span class="activity-text"><strong>Trem Rápido</strong> direto para Florença (~1h30)</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🏠</span>
+                        <span class="activity-text"><strong>Check-in</strong> no Airbnb (San Frediano/Oltrarno)</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🍽️</span>
+                        <span class="activity-text"><strong>Jantar:</strong> Mercato Centrale – ideal para variedade com 10 pessoas</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Dia 2 -->
+            <div class="day-card florenca">
+                <div class="day-header">
+                    <span class="day-number">02</span>
+                    <span class="day-date">16/02 • Seg</span>
+                </div>
+                <div class="day-city">Florença</div>
+                <h3 class="day-title">Circuito Clássico</h3>
+                <ul class="day-activities">
+                    <li>
+                        <span class="activity-icon">🏛️</span>
+                        <span class="activity-text"><strong>Manhã:</strong> Piazza della Signoria & Palazzo Vecchio (exterior)</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🌉</span>
+                        <span class="activity-text"><strong>Meio-dia:</strong> Ponte Vecchio – joalheiros históricos</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🌅</span>
+                        <span class="activity-text"><strong>Tarde:</strong> Subida gratuita ao Piazzale Michelangelo (pôr do sol!)</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🍝</span>
+                        <span class="activity-text"><strong>Jantar:</strong> Trattoria de bom custo-benefício</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Dia 3 -->
+            <div class="day-card florenca">
+                <div class="day-header">
+                    <span class="day-number">03</span>
+                    <span class="day-date">17/02 • Ter</span>
+                </div>
+                <div class="day-city">Florença</div>
+                <h3 class="day-title">Imersão no Oltrarno</h3>
+                <ul class="day-activities">
+                    <li>
+                        <span class="activity-icon">🎨</span>
+                        <span class="activity-text"><strong>Manhã/Tarde:</strong> Bairros San Frediano & Santo Spirito</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🔨</span>
+                        <span class="activity-text"><strong>Explorar:</strong> Ruas de artesãos tradicionais</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🍜</span>
+                        <span class="activity-text"><strong>Almoço:</strong> Trattoria autêntica em San Frediano</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Dia 4 -->
+            <div class="day-card florenca">
+                <div class="day-header">
+                    <span class="day-number">04</span>
+                    <span class="day-date">18/02 • Qua</span>
+                </div>
+                <div class="day-city">Bate-volta</div>
+                <h3 class="day-title">Pisa & Lucca</h3>
+                <ul class="day-activities">
+                    <li>
+                        <span class="activity-icon">🚆</span>
+                        <span class="activity-text"><strong>Transporte:</strong> Trem regional de Florença</span>
+                    </li>
+                </ul>
+                <div class="options-container">
+                    <div class="options-title">Escolha sua aventura:</div>
+                    <div class="option" data-day="4" data-option="A">
+                        <div class="option-label">Opção A – Relaxada</div>
+                        <div>PISA (manhã) – Torre Inclinada e Campo dei Miracoli. Retorno para descanso em Florença.</div>
+                    </div>
+                    <div class="option" data-day="4" data-option="B">
+                        <div class="option-label">Opção B – Completa</div>
+                        <div>PISA + LUCCA – Manhã em Pisa, tarde na cidade murada de Lucca (bike nas muralhas!)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline" id="veneza">
+            <!-- Dia 5 -->
+            <div class="day-card veneza">
+                <div class="day-header">
+                    <span class="day-number">05</span>
+                    <span class="day-date">19/02 • Qui</span>
+                </div>
+                <div class="day-city">Veneza</div>
+                <h3 class="day-title">Chegada em Veneza</h3>
+                <ul class="day-activities">
+                    <li>
+                        <span class="activity-icon">🚆</span>
+                        <span class="activity-text"><strong>Manhã:</strong> Check-out Florença → Trem Rápido para Veneza</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🚢</span>
+                        <span class="activity-text"><strong>Transporte:</strong> Vaporetto até o Airbnb (Cannaregio)</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🍷</span>
+                        <span class="activity-text"><strong>Tarde/Noite:</strong> Rota de Cicchetti e Ombra pelo Cannaregio</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Dia 6 -->
+            <div class="day-card veneza">
+                <div class="day-header">
+                    <span class="day-number">06</span>
+                    <span class="day-date">20/02 • Sex</span>
+                </div>
+                <div class="day-city">Veneza</div>
+                <h3 class="day-title">Veneza Clássica</h3>
+                <ul class="day-activities">
+                    <li>
+                        <span class="activity-icon">⛪</span>
+                        <span class="activity-text"><strong>Manhã:</strong> Praça San Marco & Ponte Rialto</span>
+                    </li>
+                </ul>
+                <div class="options-container">
+                    <div class="options-title">Escolha sua aventura:</div>
+                    <div class="option" data-day="6" data-option="A">
+                        <div class="option-label">Opção A – Ilhas</div>
+                        <div>Bate-volta de Vaporetto para BURANO – ilha das casas coloridas</div>
+                    </div>
+                    <div class="option" data-day="6" data-option="B">
+                        <div class="option-label">Opção B – Exploração</div>
+                        <div>Explorar bairros menos turísticos: Dorsoduro ou Castello</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline" id="roma">
+            <!-- Dia 7 -->
+            <div class="day-card roma">
+                <div class="day-header">
+                    <span class="day-number">07</span>
+                    <span class="day-date">21/02 • Sáb</span>
+                </div>
+                <div class="day-city">Roma</div>
+                <h3 class="day-title">Chegada em Roma</h3>
+                <ul class="day-activities">
+                    <li>
+                        <span class="activity-icon">🚆</span>
+                        <span class="activity-text"><strong>Manhã:</strong> Check-out Veneza → Trem Rápido para Roma</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🏠</span>
+                        <span class="activity-text"><strong>Tarde:</strong> Check-in no Airbnb (Monti/Esquilino)</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🌙</span>
+                        <span class="activity-text"><strong>Jantar:</strong> Imersão em Trastevere – o coração boêmio de Roma</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Dia 8 -->
+            <div class="day-card roma">
+                <div class="day-header">
+                    <span class="day-number">08</span>
+                    <span class="day-date">22/02 • Dom</span>
+                </div>
+                <div class="day-city">Roma</div>
+                <h3 class="day-title">Roma Antiga</h3>
+                <ul class="day-activities">
+                    <li>
+                        <span class="activity-icon">🏟️</span>
+                        <span class="activity-text"><strong>Manhã:</strong> Coliseu (exterior) & Via dei Fori Imperiali</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🏛️</span>
+                        <span class="activity-text"><strong>Meio-dia:</strong> Vista dos Fóruns Romanos e Palatino</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🥪</span>
+                        <span class="activity-text"><strong>Almoço:</strong> Piquenique ou Tavola Calda (comida por peso)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Dia 9 -->
+            <div class="day-card roma">
+                <div class="day-header">
+                    <span class="day-number">09</span>
+                    <span class="day-date">23/02 • Seg</span>
+                </div>
+                <div class="day-city">Roma</div>
+                <h3 class="day-title">Circuito Barroco</h3>
+                <ul class="day-activities">
+                    <li>
+                        <span class="activity-icon">⛪</span>
+                        <span class="activity-text"><strong>Manhã:</strong> Pantheon – templo mais bem preservado de Roma</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">⛲</span>
+                        <span class="activity-text"><strong>Meio-dia:</strong> Fontana di Trevi (jogue uma moeda!)</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🎨</span>
+                        <span class="activity-text"><strong>Tarde:</strong> Piazza Navona – praça barroca</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🍕</span>
+                        <span class="activity-text"><strong>Almoço:</strong> Pizza al Taglio perto do Pantheon</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Dia 10 -->
+            <div class="day-card roma">
+                <div class="day-header">
+                    <span class="day-number">10</span>
+                    <span class="day-date">24/02 • Ter</span>
+                </div>
+                <div class="day-city">Roma</div>
+                <h3 class="day-title">Vaticano & Villa Borghese</h3>
+                <ul class="day-activities">
+                    <li>
+                        <span class="activity-icon">🏰</span>
+                        <span class="activity-text"><strong>Manhã:</strong> Vaticano (exterior) & Castel Sant'Angelo (exterior)</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🌳</span>
+                        <span class="activity-text"><strong>Tarde:</strong> Villa Borghese – parque perfeito para a criança!</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">🚣</span>
+                        <span class="activity-text"><strong>Atividades:</strong> Pedalinho no lago, playground, passeio de bicicleta</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Dia 11 -->
+            <div class="day-card roma">
+                <div class="day-header">
+                    <span class="day-number">11</span>
+                    <span class="day-date">25/02 • Qua</span>
+                </div>
+                <div class="day-city">Roma</div>
+                <h3 class="day-title">Dia Livre & Despedida</h3>
+                <div class="options-container">
+                    <div class="options-title">Escolha sua aventura:</div>
+                    <div class="option" data-day="11" data-option="A">
+                        <div class="option-label">Opção A – Bares & Compras</div>
+                        <div>Explorar o bairro Monti – lojas vintage, bares de aperitivo</div>
+                    </div>
+                    <div class="option" data-day="11" data-option="B">
+                        <div class="option-label">Opção B – Revisitar</div>
+                        <div>Voltar ao local favorito da viagem</div>
+                    </div>
+                </div>
+                <ul class="day-activities" style="margin-top: 1rem;">
+                    <li>
+                        <span class="activity-icon">🥂</span>
+                        <span class="activity-text"><strong>Noite:</strong> Jantar de Despedida em Trastevere</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Dia 12 -->
+            <div class="day-card roma">
+                <div class="day-header">
+                    <span class="day-number">12</span>
+                    <span class="day-date">26/02 • Qui</span>
+                </div>
+                <div class="day-city">Partida</div>
+                <h3 class="day-title">Arrivederci, Italia! ✈️</h3>
+                <ul class="day-activities">
+                    <li>
+                        <span class="activity-icon">🚆</span>
+                        <span class="activity-text"><strong>Manhã:</strong> Leonardo Express (Termini → Aeroporto FCO)</span>
+                    </li>
+                    <li>
+                        <span class="activity-icon">✈️</span>
+                        <span class="activity-text"><strong>12h:</strong> Voo de volta para o Brasil</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Budget Section -->
+    <section class="budget-section" id="orcamento">
+        <h2 class="section-title">💰 Orçamento</h2>
+        <div class="budget-grid">
+            <div class="budget-item">
+                <h4>✈️ Aéreo (GRU ↔ FCO)</h4>
+                <div class="budget-value">R$ 5.000</div>
+                <div class="budget-note">por pessoa • Total: R$ 50.000</div>
+            </div>
+            <div class="budget-item">
+                <h4>🏠 Hospedagem (11 noites)</h4>
+                <div class="budget-value">R$ 1.925</div>
+                <div class="budget-note">por pessoa (~€297) • Total: R$ 19.250</div>
+            </div>
+            <div class="budget-item">
+                <h4>🚆 Despesas Diárias</h4>
+                <div class="budget-value">R$ 5.370</div>
+                <div class="budget-note">por pessoa (~€830) • Total: R$ 53.700</div>
+            </div>
+            <div class="budget-item budget-total">
+                <h4>🎯 TOTAL DA VIAGEM</h4>
+                <div class="budget-value">R$ 122.950</div>
+                <div class="budget-note">R$ 12.295 por pessoa • Câmbio Wise: €1 = R$ 6,47</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gastronomy Section -->
+    <section class="gastro-section" id="gastronomia">
+        <h2 class="section-title">🍝 O Que Comer & Beber</h2>
+        <div class="gastro-grid">
+            <div class="gastro-card florenca">
+                <div class="gastro-header">
+                    <h3>Florença</h3>
+                    <span>Comida de alma toscana</span>
+                </div>
+                <div class="gastro-body">
+                    <div class="dish">
+                        <div class="dish-name">Pappa al Pomodoro</div>
+                        <div class="dish-desc">Sopão de pão e tomate – barato e reconfortante</div>
+                    </div>
+                    <div class="dish">
+                        <div class="dish-name">Lampredotto</div>
+                        <div class="dish-desc">Sanduíche de tripa no carrinho de rua – clássico local!</div>
+                    </div>
+                    <div class="dish">
+                        <div class="dish-name">Schiacciata</div>
+                        <div class="dish-desc">Pão achatado recheado – lanche perfeito</div>
+                    </div>
+                    <div class="dish">
+                        <div class="dish-name">Aperitivo</div>
+                        <div class="dish-desc">Spritz ou Negroni + petiscos grátis nos bares</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gastro-card veneza">
+                <div class="gastro-header">
+                    <h3>Veneza</h3>
+                    <span>Rota dos Bacari (bares!)</span>
+                </div>
+                <div class="gastro-body">
+                    <div class="dish">
+                        <div class="dish-name">Cicchetti</div>
+                        <div class="dish-desc">Tapas venezianas ~€1-3 cada – jantar pulando de bar em bar</div>
+                    </div>
+                    <div class="dish">
+                        <div class="dish-name">Ombra de Vino</div>
+                        <div class="dish-desc">Copinho de vinho ~€2-3 – pede no balcão e bebe em pé</div>
+                    </div>
+                    <div class="dish">
+                        <div class="dish-name">Spritz Veneziano</div>
+                        <div class="dish-desc">Aperol ou Select – o ritual do fim de tarde</div>
+                    </div>
+                    <div class="dish">
+                        <div class="dish-name">Tramezzini</div>
+                        <div class="dish-desc">Sanduíches triangulares – lanche rápido e barato</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gastro-card roma">
+                <div class="gastro-header">
+                    <h3>Roma</h3>
+                    <span>Comer bem sem gastar muito</span>
+                </div>
+                <div class="gastro-body">
+                    <div class="dish">
+                        <div class="dish-name">Pizza al Taglio</div>
+                        <div class="dish-desc">Pizza no peso – almoço por ~€5-8 e mata a fome</div>
+                    </div>
+                    <div class="dish">
+                        <div class="dish-name">Supplì</div>
+                        <div class="dish-desc">Bolinho de arroz frito com queijo – petisco de rua</div>
+                    </div>
+                    <div class="dish">
+                        <div class="dish-name">Pasta nas Trattorias</div>
+                        <div class="dish-desc">Carbonara, Cacio e Pepe – ~€10-14 o prato</div>
+                    </div>
+                    <div class="dish">
+                        <div class="dish-name">Aperitivo em Trastevere</div>
+                        <div class="dish-desc">Drinks + petiscos ao pôr do sol – vibe garantida</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="tips-section" id="dicas">
+        <h2 class="section-title">💡 Dicas Práticas</h2>
+        <div class="tips-grid">
+            <div class="tip-card">
+                <h4>💶 Dinheiro</h4>
+                <ul>
+                    <li>Leve €150-200 em espécie por pessoa</li>
+                    <li>Cicchetti e bares pequenos = só cash</li>
+                    <li>Resto no cartão Wise (melhor câmbio)</li>
+                </ul>
+            </div>
+            <div class="tip-card">
+                <h4>🛍️ Saldos de Inverno</h4>
+                <ul>
+                    <li>Fevereiro = época oficial de descontos</li>
+                    <li>Ótimo para couro em Florença</li>
+                    <li>Roupas e acessórios com bons preços</li>
+                </ul>
+            </div>
+            <div class="tip-card">
+                <h4>🌡️ Clima & Vestuário</h4>
+                <ul>
+                    <li>Temperatura: 4°C a 13°C</li>
+                    <li>Frio e úmido – vista em camadas</li>
+                    <li>Botas confortáveis são essenciais</li>
+                    <li>Casaco impermeável/corta-vento</li>
+                </ul>
+            </div>
+            <div class="tip-card">
+                <h4>🚍 Transporte Local</h4>
+                <ul>
+                    <li>Roma: Passe 48h/72h (€12.50/€18)</li>
+                    <li>Florença: Bilhete simples €1.50</li>
+                    <li>Veneza: Passe Vaporetto 24h/48h (€25/€35)</li>
+                </ul>
+            </div>
+            <div class="tip-card">
+                <h4>👶 Para a Criança</h4>
+                <ul>
+                    <li>Villa Borghese tem playground e pedalinho</li>
+                    <li>Muralhas de Lucca são perfeitas para bicicleta</li>
+                    <li>Veneza é uma aventura de descobertas</li>
+                    <li>Pizza e Gelato sempre fazem sucesso!</li>
+                </ul>
+            </div>
+            <div class="tip-card">
+                <h4>📍 Bairros Recomendados</h4>
+                <ul>
+                    <li><strong>Florença:</strong> San Frediano/Oltrarno</li>
+                    <li><strong>Veneza:</strong> Cannaregio</li>
+                    <li><strong>Roma:</strong> Monti/Esquilino</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section">
+        <div class="countdown-title">⏰ Contagem Regressiva para a Aventura</div>
+        <div class="countdown-grid" id="countdown">
+            <div class="countdown-item">
+                <div class="countdown-value" id="days">---</div>
+                <div class="countdown-label">Dias</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-value" id="hours">--</div>
+                <div class="countdown-label">Horas</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-value" id="minutes">--</div>
+                <div class="countdown-label">Minutos</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-value" id="seconds">--</div>
+                <div class="countdown-label">Segundos</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <span class="emoji">🇮🇹</span>
+        <p>"Bora comer, beber e se perder na Itália!"</p>
+    </footer>
+
+    <!-- Checklist Button -->
+    <button class="checklist-btn" id="checklistBtn">✓</button>
+
+    <!-- Checklist Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>📋 Checklist da Viagem</h3>
+                <button class="modal-close" id="modalClose">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="checklist-category">Documentos</div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check1">
+                    <label for="check1">Passaporte válido (6+ meses)</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check2">
+                    <label for="check2">Seguro viagem internacional</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check3">
+                    <label for="check3">Passagens aéreas impressas/app</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check4">
+                    <label for="check4">Reservas dos trens (Italo/Trenitalia)</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check5">
+                    <label for="check5">Confirmações Airbnb</label>
+                </div>
+
+                <div class="checklist-category">Financeiro</div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check6">
+                    <label for="check6">Euros em espécie (€200-250/pessoa)</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check7">
+                    <label for="check7">Cartão internacional habilitado</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check8">
+                    <label for="check8">Avisar banco sobre a viagem</label>
+                </div>
+
+                <div class="checklist-category">Bagagem</div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check9">
+                    <label for="check9">Roupas térmicas e camadas</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check10">
+                    <label for="check10">Casaco impermeável</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check11">
+                    <label for="check11">Botas confortáveis para caminhada</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check12">
+                    <label for="check12">Adaptador de tomada (tipo C/L)</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check13">
+                    <label for="check13">Medicamentos pessoais</label>
+                </div>
+
+                <div class="checklist-category">Tecnologia</div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check14">
+                    <label for="check14">Chip internacional ou eSIM</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check15">
+                    <label for="check15">Apps: Google Maps, Trenitalia, Google Tradutor</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check16">
+                    <label for="check16">Powerbank carregado</label>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+                </div>
+                <div class="progress-text" id="progressText">0 de 16 itens concluídos</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const tripDate = new Date('2026-02-15T00:00:00');
+            const now = new Date();
+            const diff = tripDate - now;
+
+            if (diff > 0) {
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+                document.getElementById('days').textContent = days;
+                document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+            }
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // Scroll Animation for Day Cards
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.day-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Navigation
+        document.querySelectorAll('.nav-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const section = btn.dataset.section;
+                const target = document.getElementById(section);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+                
+                document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            });
+        });
+
+        // Options Selection
+        document.querySelectorAll('.option').forEach(option => {
+            option.addEventListener('click', () => {
+                const day = option.dataset.day;
+                document.querySelectorAll(`.option[data-day="${day}"]`).forEach(opt => {
+                    opt.classList.remove('selected');
+                });
+                option.classList.add('selected');
+                
+                // Save to localStorage
+                localStorage.setItem(`day${day}Option`, option.dataset.option);
+            });
+        });
+
+        // Load saved options
+        document.querySelectorAll('.option').forEach(option => {
+            const day = option.dataset.day;
+            const saved = localStorage.getItem(`day${day}Option`);
+            if (saved === option.dataset.option) {
+                option.classList.add('selected');
+            }
+        });
+
+        // Checklist Modal
+        const checklistBtn = document.getElementById('checklistBtn');
+        const modalOverlay = document.getElementById('modalOverlay');
+        const modalClose = document.getElementById('modalClose');
+
+        checklistBtn.addEventListener('click', () => {
+            modalOverlay.classList.add('active');
+        });
+
+        modalClose.addEventListener('click', () => {
+            modalOverlay.classList.remove('active');
+        });
+
+        modalOverlay.addEventListener('click', (e) => {
+            if (e.target === modalOverlay) {
+                modalOverlay.classList.remove('active');
+            }
+        });
+
+        // Checklist Progress
+        function updateProgress() {
+            const checkboxes = document.querySelectorAll('.checklist-item input[type="checkbox"]');
+            const checked = document.querySelectorAll('.checklist-item input[type="checkbox"]:checked').length;
+            const total = checkboxes.length;
+            const percentage = (checked / total) * 100;
+            
+            document.getElementById('progressFill').style.width = percentage + '%';
+            document.getElementById('progressText').textContent = `${checked} de ${total} itens concluídos`;
+
+            // Save to localStorage
+            checkboxes.forEach(cb => {
+                localStorage.setItem(cb.id, cb.checked);
+            });
+        }
+
+        // Load saved checklist state
+        document.querySelectorAll('.checklist-item input[type="checkbox"]').forEach(cb => {
+            const saved = localStorage.getItem(cb.id);
+            if (saved === 'true') {
+                cb.checked = true;
+            }
+            cb.addEventListener('change', updateProgress);
+        });
+
+        updateProgress();
+
+        // Smooth scroll for hero indicator
+        document.querySelector('.scroll-indicator').addEventListener('click', () => {
+            document.getElementById('resumo').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
